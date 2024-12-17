@@ -1,3 +1,4 @@
+```
 # This program is to demonstrate a pick and place program
 # There are 3 chutes that are gravity fed to dispense cylindrical objects (we are using glue sticks)
 # The program will be run from an app that will take the number of each product
@@ -99,3 +100,4 @@ for i = 1..num_product_3:
     get_and_place_chute_product(chute_03_approach, chute_03_pick, chute_03_up)
 
 move via joint_p2p() to home
+```
